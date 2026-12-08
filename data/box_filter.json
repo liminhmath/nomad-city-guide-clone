@@ -1,0 +1,75 @@
+{
+  "Sidebar_Filters": {
+    "sections": [
+      {
+        "heading": "What",
+        "type": "pill-groups",
+        "groups": [
+          {
+            "items": [
+              { "label": "🍦 Cold now", "tip": "Temperature < 20° aka cold or freezing" },
+              { "label": "🌤 Mild now", "tip": "Temperature < 20° aka cold or freezing", "class": "nl-pill-mid" },
+              { "label": "☀️ Warm now", "tip": "Temperature < 20° aka cold or freezing" }
+            ]
+          },
+          {
+            "items": [
+              { "label": "💵<US$1K/mo", "tip": "Budget filter" },
+              { "label": "💵<US$2K/mo", "tip": "Budget filter", "class": "nl-pill-mid" },
+              { "label": "💰<US$3K/mo", "tip": "Budget filter" }
+            ]
+          }
+        ],
+        "dual_rows": [
+          ["👮‍ Safe", "📡 Fast internet"],
+          ["💨 Clean air now", "👍 Liked by members"],
+          ["🔥 Popular now", "📈 Growing in nomads"],
+          ["✨ You haven't been", "✨ For you"],
+          ["🇰🇭 Near Cambodia", ""]
+        ],
+        "special_pills": [
+          { "label": "🏅 Top ranked", "class": "nl-pill-divider" },
+          { "label": "💎 Hidden gem" }
+        ]
+      },
+      {
+        "heading": "Where",
+        "type": "region-grid",
+        "regions": [
+          { "icon": "🌍", "name": "North America", "class": "nl-bdr-right nl-bdr-bottom" },
+          { "icon": "💃", "name": "Latin America", "class": "nl-bdr-right nl-bdr-bottom" },
+          { "icon": "EU", "name": "Europe", "class": "nl-bdr-right nl-bdr-bottom" },
+          { "icon": "🌍", "name": "Africa", "class": "nl-bdr-bottom" },
+          { "icon": "🕌", "name": "Middle East", "class": "nl-bdr-right" },
+          { "icon": "⛩️", "name": "Asia", "class": "nl-bdr-right" },
+          { "icon": "🏄", "name": "Oceania", "class": "nl-bdr-right" },
+          { "icon": "🛰", "name": "Space", "class": "" }
+        ],
+        "dual_rows": [
+          ["🇰🇭 Cambodia", "🇺🇸 US"],
+          ["🇨🇦 Canada", "🇨🇳 China"]
+        ]
+      },
+      {
+        "heading": "Visa free for (>30 Days) for these passports",
+        "type": "passport-selectors",
+        "selectors": [
+          "Select your passport",
+          "Select your partner's passport",
+          "Select your friend's passport (third wheel)"
+        ],
+        "passports": [
+          { "name": "Afghanistan", "flag": "🇦🇫" },
+          { "name": "Angola", "flag": "🇦🇴" },
+          { "name": "Cambodia", "flag": "🇰🇭" },
+          { "name": "United States", "flag": "🇺🇸" }
+        ],
+        "footer_rows": [
+          ["🇺🇸 United States", "🏝 Caribbean"],
+          ["🇪🇺 European Union", "🇪🇺 Not in Schengen"],
+          ["🤝 Easy to make friends", "❤️ Great for dating"]
+        ]
+      }
+    ]
+  }
+}

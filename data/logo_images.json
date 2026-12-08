@@ -1,0 +1,12 @@
+{
+  "Logo_image": [
+    { "src": "images/news/nyt.png", "alt": "nyt" },
+    { "src": "images/news/ft.png", "alt": "financial" },
+    { "src": "images/news/bbc.png", "alt": "bbc" },
+    { "src": "images/news/cnn.png", "alt": "cnn" },
+    { "src": "images/news/usa-today.png", "alt": "us-today" },
+    { "src": "images/news/cnbc.png", "alt": "cnbc" },
+    { "src": "images/news/guardian.png", "alt": "the-guardian" },
+    { "src": "images/news/politico.png", "alt": "politico" }
+  ]
+}

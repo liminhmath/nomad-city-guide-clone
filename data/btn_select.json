@@ -1,0 +1,12 @@
+{
+  "Btn_select": {
+    "wrapperClass": "btn-top-bar",
+    "tooltip": "Change the current view to see",
+    "selectClass": "select-top-bar",
+    "options": [
+      { "value": "grid", "label": "Grid view", "selected": true },
+      { "value": "map", "label": "Map view", "selected": false },
+      { "value": "chart", "label": "Chart view", "selected": false }
+    ]
+  }
+}

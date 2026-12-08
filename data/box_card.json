@@ -1,0 +1,22 @@
+{
+  "Box_Cards": [
+    {
+      "text": "\"Nomads.com ranks destinations that are accommodating to digital nomads, based on factors like cost of living, internet speed and weather\"",
+      "image_src": "images/nyt-wide.webp",
+      "image_alt": "nyt wide",
+      "class": "box-card1"
+    },
+    {
+      "text": "\"The rankings of Nomads.com's cities are constantly in flux (all the data is refreshed in real-time based on user input)\"",
+      "image_src": "images/news/bbc.png",
+      "image_alt": "bbc",
+      "class": "box-card2"
+    },
+    {
+      "text": "\"Nomads.com is a Kayak-like aggregator for potential work destinations, ranking internet, price, and safety\"",
+      "image_src": "images/techcrunch.png",
+      "image_alt": "techcrunch",
+      "class": "box-card3"
+    }
+  ]
+}

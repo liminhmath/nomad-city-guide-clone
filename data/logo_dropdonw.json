@@ -1,0 +1,83 @@
+{
+  "Logo_dropdonw": {
+    "logo-filter": {
+      "icon": "images/logo-reasearch.ico",
+      "tooltip": "Sort results by any attribute you like"
+   
+    },
+    "dropdonw": [
+      {
+        "logo-group": "Account",
+        "items": [
+          { "label": "🌎 Join Nomads.com", "url": "#" },
+          { "label": "👋 Log in", "url": "#" }
+        ]
+      },
+      {
+        "logo-group": "General",
+        "items": [
+          { "label": "Frontpage", "url": "#", "icon": "images/logo-reasearch.ico" },
+          { "label": "🌗 Dark mode", "url": "#" },
+          { "label": "❤️ Your favorites", "url": "#" },
+          { "label": "🚑 Nomad insurance", "url": "#" }
+        ]
+      },
+      {
+        "logo-group": "Top jobs",
+        "items": [
+          { "label": "❤️ Dating app", "url": "#" },
+          { "label": "🤝 Friend finder", "url": "#" },
+          { "label": "💬 Chat", "url": "#" },
+          { "label": "🌎 Members map", "url": "#" },
+          { "label": "💈 Host meetup", "url": "#", "badge": "new" },
+          { "label": "🍹 Attend meetup", "url": "#" }
+        ]
+      },
+      {
+        "logo-group": "Companies",
+        "items": [
+          { "label": "🏜 Explore", "url": "#" },
+          { "label": "🎒 NomadGPT", "url": "#" },
+          { "label": "📸 Vote on photos", "url": "#" },
+          { "label": "🗓 Residence calendar", "url": "#" },
+          { "label": "💸 FIRE calculator", "url": "#" },
+          { "label": "🌤 Climate finder", "url": "#" },
+          { "label": "💥 Fastest growing", "url": "#" },
+          { "label": "📊 Nomad stats", "url": "#", "badge": "new" },
+          { "label": "🧪 State of remote work", "url": "#", "badge": "new" },
+          { "label": "📜 History of nomads", "url": "#", "badge": "new" },
+          { "label": "🕸 Network graph", "url": "#" },
+          { "label": "🔌 Fastest internet", "url": "#" },
+          { "label": "🏆 Best place now", "url": "#" },
+          { "label": "🔮 Random place", "url": "#" }
+        ]
+      },
+      {
+        "logo-group": "Help",
+        "items": [
+          { "label": "💡 Ideas + bugs", "url": "#" },
+          { "label": "🚀 Changelog", "url": "#" },
+          { "label": "🛍️ Merch", "url": "#" },
+          { "label": "🛟 FAQ & Help", "url": "#" }
+        ]
+      },
+      {
+        "logo-group": "Other projects",
+        "items": [
+          { "label": "🏩 Hotel List", "url": "#" },
+          { "label": "🛰 Remote jobs", "url": "#" },
+          { "label": "✈️ Airline List", "url": "#" },
+          { "label": "🗺 Neighborhoods", "url": "#" },
+          { "label": "💾 Pieter", "url": "#" },
+          { "label": "✈️ fly.pieter.com", "url": "#" },
+          { "label": "🏝 Coworkations", "url": "#" },
+          { "label": "☕️ Nomad Cafe", "url": "#" },
+          { "label": "🏡 Interior AI", "url": "#" },
+          { "label": "📸 Photo AI", "url": "#" },
+          { "label": "🇪🇺 eu/acc", "url": "#" },
+          { "label": "📑 JSON.pub", "url": "#" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "nomad_scores_selector": {
+    "wrapperClass": "btn-nomad-score",
+    "tooltip": "Sort results by any attribute you like",
+    "selectClass": "select-nomad-score",
+    "groups": [
+      {
+        "label": "Scores and Metrics",
+        "options": [
+          { "value": "nomad_score", "label": "Nomad Score", "selected": true },
+          { "value": "solomad_score", "label": "Solomad score" },
+          { "value": "family_score", "label": "Family score" },
+          { "value": "life_score", "label": "Quality of life score" },
+          { "value": "personal_score", "label": "Your Score" },
+          { "value": "cost_for_nomad_in_usd", "label": "Cost for nomad" },
+          { "value": "internet_speed", "label": "Internet speed" },
+          { "value": "leisure_quality", "label": "Fun" },
+          { "value": "safety_level", "label": "Safety" },
+          { "value": "temperatureC", "label": "Temperature (now)" },
+          { "value": "temperatureC_feels_like", "label": "Temperature (feels like, now)" },
+          { "value": "temperatureC_annual_median", "label": "Temperature (annual avg)" },
+          { "value": "air_quality_now", "label": "Air quality (now)" },
+          { "value": "air_quality_annual_or_now", "label": "Air quality (annual avg)" },
+          { "value": "ac_prevalence", "label": "AC prevalence %" },
+          { "value": "humidity", "label": "Humidity (now)" }
+        ]
+      },
+      {
+        "label": "Social",
+        "options": [
+          { "value": "likes_ratio", "label": "Members rating" },
+          { "value": "users_count_est", "label": "Nomads there now" },
+          { "value": "users_count_been_est", "label": "Nomads been" },
+          { "value": "users_count_male_est", "label": "Men nomads now" },
+          { "value": "users_count_female_est", "label": "Women nomads now" },
+          { "value": "nomads_percentage_of_population", "label": "Nomads % of population" },
+          { "value": "nomads_percentage_of_tourists", "label": "Nomads % of tourists" },
+          { "value": "review_count", "label": "Number of reviews" },
+          { "value": "trip_length_median", "label": "Trip duration (median)" },
+          { "value": "pageviews_30d", "label": "Pageviews" },
+          { "value": "pageviews_growth_30d", "label": "Pageviews growth" },
+          { "value": "users_count_been_gender_ratio_female", "label": "Nomads gender ratio" },
+          { "value": "nomad_vs_local_gender_ratio", "label": "Nomad vs. local gender ratio" },
+          { "value": "chat_messages_count", "label": "Nomads.com Chat messages" },
+          { "value": "likes", "label": "Likes from members" },
+          { "value": "dislikes", "label": "Dislikes from members" },
+          { "value": "likes_ratio2", "label": "Like/dislike ratio" },
+          { "value": "likes_percentage", "label": "Liked percentage" },
+          { "value": "likes_locals", "label": "Likes from locals" },
+          { "value": "dislikes_locals", "label": "Dislikes from locals" },
+          { "value": "likes_male_ratio", "label": "Like/dislike ratio by men" },
+          { "value": "likes_female_ratio", "label": "Like/dislike ratio by women" }
+        ]
+      },
+      {
+        "label": "Cost",
+        "options": [
+          { "value": "cost_for_nomad_in_usd2", "label": "Cost for nomad" },
+          { "value": "local_cost_in_usd", "label": "Cost for local" },
+          { "value": "long_term_cost_in_usd", "label": "Cost for expat" }
+        ]
+      },
+      {
+        "label": "Travel",
+        "options": [
+          { "value": "last_5_year_growth", "label": "Growth in trips 5Y" },
+          { "value": "last_2_year_growth", "label": "Growth in trips 2Y" },
+          { "value": "last_1_year_growth", "label": "Growth in trips 1Y" },
+          { "value": "tourist_visitors_2020_growth", "label": "Tourism growth 2020" },
+          { "value": "tourist_visitors_2017", "label": "Tourists per year" },
+          { "value": "tourists_per_capita", "label": "Tourists per capita" },
+          { "value": "return_rate", "label": "Return rate for nomads" }
+        ]
+      },
+      {
+        "label": "Geo",
+        "options": [
+          { "value": "distance", "label": "Distance to Cambodia" },
+          { "value": "flight_time", "label": "Flight time from Cambodia" },
+          { "value": "altitude", "label": "Altitude" },
+          { "value": "climate_koppen_name", "label": "Climate" },
+          { "value": "latitude", "label": "Latitude (N to S)" },
+          { "value": "longitude", "label": "Longitude (E to W)" }
+        ]
+      },
+      {
+        "label": "Housing",
+        "options": [
+          { "value": "hotel_price_in_usd", "label": "Hotel price" },
+          { "value": "airbnb_median_price_in_usd", "label": "Airbnb price" },
+          { "value": "apartment_cost_in_usd", "label": "Rent price 1br" },
+          { "value": "airbnb_vs_apartment_ratio", "label": "Airbnb price vs. rent price" },
+          { "value": "median_home_price_in_usd", "label": "House price (median)" },
+          { "value": "beer_in_cafe_in_usd", "label": "Beer price" }
+        ]
+      },
+      {
+        "label": "Environment",
+        "options": [
+          { "value": "air_quality_now_env", "label": "Air quality (now)" },
+          { "value": "air_quality_annual_env", "label": "Air quality (annual avg)" },
+          { "value": "environmental_score", "label": "Sustainability (EPI)" },
+          { "value": "co2_emissions_in_kt", "label": "CO2 emissions" },
+          { "value": "co2_emissions_per_capita", "label": "CO2 per capita" },
+          { "value": "noise_decibel", "label": "Noise pollution" },
+          { "value": "light_pollution", "label": "Light pollution" },
+          { "value": "uv_index", "label": "UV index" },
+          { "value": "commute_time_per_10km_in_minutes", "label": "Commute time" },
+          { "value": "nightlife", "label": "Nightlife" },
+          { "value": "adult_nightlife", "label": "Adult nightlife" }
+        ]
+      },
+      {
+        "label": "Society",
+        "options": [
+          { "value": "female_friendly", "label": "Female safety" },
+          { "value": "friendliness_to_foreigners", "label": "Foreigner friendliness" },
+          { "value": "racial_tolerance", "label": "Racial tolerance" },
+          { "value": "press_freedom_score", "label": "Freedom of speech" },
+          { "value": "electrical_outages_per_year", "label": "Power cuts" },
+          { "value": "democracy_score", "label": "Democracy" },
+          { "value": "human_development_index", "label": "Human Development Index" },
+          { "value": "education_index_score", "label": "Education" },
+          { "value": "religious", "label": "Religious" },
+          { "value": "islamic", "label": "Islamic" },
+          { "value": "population", "label": "Population" },
+          { "value": "population_density", "label": "Population density" },
+          { "value": "happiness_score", "label": "Happiness" },
+          { "value": "iq_level", "label": "Intelligence (IQ)" },
+          { "value": "lgbt_friendly", "label": "LGBTQ+ friendliness" },
+          { "value": "refugees_per_1000", "label": "Refugees per 1,000 ppl" },
+          { "value": "refugees_by_country_of_origin", "label": "Refugees by country of origin" },
+          { "value": "legal_drinking_age", "label": "Legal drinking age" },
+          { "value": "sexual_partners", "label": "Sexual partners avg" },
+          { "value": "sexual_openness", "label": "Sexual openness" }
+        ]
+      },
+      {
+        "label": "Economics",
+        "options": [
+          { "value": "gdp_per_capita_in_usd", "label": "Income / GDP per capita" },
+          { "value": "gdp_growth_rate", "label": "Growth rate economy (GDP)" },
+          { "value": "income_inequality", "label": "Income inequality" },
+          { "value": "labor_productivity", "label": "Labor productivity" },
+          { "value": "gender_equality", "label": "Gender equality" },
+          { "value": "gender_pay_gap", "label": "Gender pay gap" },
+          { "value": "venture_capital_per_year_in_usd", "label": "Venture capital" },
+          { "value": "venture_capital_per_year_per_capita", "label": "Venture capital per capita" },
+          { "value": "tax_to_gdp_ratio", "label": "Tax rate (% of GDP)" },
+          { "value": "short_term_cost_of_living_vs_gdp_per_capita_ratio", "label": "Cost-to-income ratio" },
+          { "value": "tax_per_capita_in_usd", "label": "Tax per capita" },
+          { "value": "product_quality_index", "label": "Product quality" }
+        ]
+      },
+      {
+        "label": "Health",
+        "options": [
+          { "value": "birth_rate", "label": "Birth rate" },
+          { "value": "homelessness_per_100k", "label": "Homelessness" },
+          { "value": "gender_ratio_male", "label": "Gender ratio" },
+          { "value": "gender_ratio_female", "label": "Gender ratio (inv)" },
+          { "value": "gender_ratio_young_female", "label": "Gender ratio (young)" },
+          { "value": "gender_ratio_young_male", "label": "Gender ratio (young, inv)" },
+          { "value": "average_height", "label": "Height" },
+          { "value": "average_height_male", "label": "Height men" },
+          { "value": "average_height_female", "label": "Height women" },
+          { "value": "overweight_rate", "label": "Overweight rate (BMI>25)" },
+          { "value": "obesity_rate", "label": "Obesity rate (BMI>30)" },
+          { "value": "bmi_male", "label": "Body mass index men" },
+          { "value": "bmi_female", "label": "Body mass index women" },
+          { "value": "plastic_surgery_per_year_per_100k", "label": "Plastic surgery" },
+          { "value": "diabetes_prevalence", "label": "Diabetes prevalence" },
+          { "value": "smoking_prevalence", "label": "Smoking % / pop" },
+          { "value": "smoking_packs_per_year", "label": "Smoking packs / year" },
+          { "value": "alcohol_consumption_per_capita", "label": "Alcohol consumption" },
+          { "value": "calories_per_capita", "label": "Calorie consumption" },
+          { "value": "carb_to_protein_ratio", "label": "Carb to protein consumption ratio" },
+          { "value": "carbs_percentage_per_capita", "label": "Carbs consumption %" },
+          { "value": "protein_percentage_per_capita", "label": "Protein consumption %" },
+          { "value": "fats_percentage_per_capita", "label": "Fats consumption %" },
+          { "value": "sugar_consumption_per_capita", "label": "Sugar consumption" },
+          { "value": "fat_consumption_per_capita", "label": "Fat consumption" },
+          { "value": "protein_consumption_per_capita", "label": "Protein consumption" },
+          { "value": "coronary_heart_disease_death_rate", "label": "Heart disease death rate" },
+          { "value": "cancer_rate", "label": "Cancer rate" },
+          { "value": "life_expectancy", "label": "Life expectancy" },
+          { "value": "median_age", "label": "Median age" },
+          { "value": "healthcare_score", "label": "Healthcare" },
+          { "value": "hospital_score", "label": "Hospital ranking" },
+          { "value": "suicide_rate", "label": "Suicide rate" },
+          { "value": "crossfit_gyms", "label": "Crossfit gyms" }
+        ]
+      }
+    ]
+  }
+}

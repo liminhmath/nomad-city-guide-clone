@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nomads list</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="main-main">
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="video-wrapper">
+        <div class="content">
+
+          <!-- Left box -->
+          <div class="left-box">
+            <div class="top-img">
+              <img src="images/laurel2.svg" alt="laurel" class="img">
+              <span class="text-inner">#1 Nomad Community</span><br>
+              <div class="tex-top">
+                <span class="star"><img src="images/star.svg" alt="star"></span>
+                <span class="star"><img src="images/star.svg" alt="star"></span>
+                <span class="star"><img src="images/star.svg" alt="star"></span>
+                <span class="star"><img src="images/star.svg" alt="star"></span>
+                <span class="star"><img src="images/star.svg" alt="star"></span>
+              </div>
+              <span class="text-bottom">Since 2014</span>
+            </div>
+            <div class="text-go-nomad">🌍 Go nomad</div>
+            <div class="caption">Join a global community of remote workers living and traveling around the world</div>
+            <div id="user"></div>
+            <div id="text_line"></div>
+          </div>
+          <!-- //Left box -->
+
+          <!-- Right box -->
+          <div class="right-box">
+            <div class="card-img">
+              <img src="images/thumbnail.jpg" alt="thumbnail">
+            </div>
+            <div class="box-input">
+              <input id="input-type" type="email" placeholder="Type your email" autofocus>
+            </div>
+            <div class="button-join">
+              <button class="btn-join">Join Nomads.com →</button>
+            </div>
+            <p class="text-sub">If you already have an account, we'll log you in</p>
+          </div>
+          <!-- //Right box -->
+
+        </div>
+
+        <video autoplay muted loop playsinline class="background-video">
+          <source src="./videos/nomad_intro_val1.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <!-- Wave -->
+      <div class="wave-curve">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M1440,21.2101911 
+              L1440,120 
+              L0,120 
+              L0,21.2101911 
+              C120,35.0700637 240,42 360,42 
+              C480,42 600,35.0700637 720,21.2101911 
+              C808.32779,12.416393 874.573633,6.87702029 918.737528,4.59207306 
+              C972.491685,1.8109458 1026.24584,0.420382166 1080,0.420382166 
+              C1200,0.420382166 1320,7.35031847 1440,21.2101911 Z"
+            fill="#fbfaf8">
+          </path>
+        </svg>
+      </div>
+
+      <div id="logo_img"></div>
+    </div>
+    <!-- //Hero -->
+
+    <!-- Box card quotes -->
+    <div class="box-card" id="box_card"></div>
+
+    <!-- Main bar -->
+<div class="main-bar">
+  <div class="top-bar">
+
+    <!-- Left group -->
+    <div class="top-bar-left">
+      <div class="logo-filter" data-tip="Sort results by any attribute you like">
+        <div class="img-logo"><img src="images/logo-reasearch.ico" alt="logo"></div>
+        <span class="arrow"><img src="images/arrow.svg" alt="logo"></span>
+        <div id="logo_dropdonw"></div>
+      </div>
+      <div class="dropdown-logo" id="drop-menu"></div>
+
+      <div class="btn-felter">Filters</div>
+      <div class="nl-sidebar-wrap" id="nl-filter-sidebar">
+        <div id="filter-content-target"></div>
+      </div>
+
+      <div class="search-input" id="search-wrapper" style="position: relative;">
+        <input type="text" placeholder="Search or filter" autocomplete="off"
+          id="search-input-field" style="position: relative;">
+        <span class="pluds" id="plus-1">+</span>
+        <div class="search-dropdown" id="search-dropdown">
+          <div class="search-dropdown-grid" id="search-dropdown_grid"></div>
+        </div>
+      </div>
+    </div>
+    <!-- //Left group -->
+
+    <!-- Right group -->
+    <div class="top-bar-right">
+      <button class="btn-top-bar" id="compare-btn">Compare</button>
+      <div class="btn-top-bar" data-tip="Change the current view to see">
+        <div class="select-top-bar" id="btn_select"></div>
+      </div>
+      <div id="nomad_score"></div>
+      <div class="btn-join">Join Nomads.com →</div>
+    </div>
+    <!-- //Right group -->
+
+  </div>
+
+  <!-- Cards -->
+  <div class="main-content">
+    <div class="block-card" id="block_card"></div>
+  </div>
+
+</div>
+<!-- //Main bar -->
+
+  </div>
+
+  <!-- Popup -->
+  <div class="popup-bg" id="popup-bg">
+    <div class="popup-box" id="popup-box">
+      <div class="popup-inner">
+
+        <div class="popup-left">
+          <span class="close-btn" id="close-btn">×</span>
+          <div class="stars">
+            <img src="images/emoji-star.png" alt="star">
+            <img src="images/emoji-star.png" alt="star">
+            <img src="images/emoji-star.png" alt="star">
+            <img src="images/emoji-star.png" alt="star">
+            <img src="images/emoji-star.png" alt="star">
+          </div>
+          <div class="stars-text">
+            Customer rating <strong>9.0 | 8,354</strong> reviews
+          </div>
+          <div class="features-list">
+            <div class="feature-text">✅ <strong>Join a global community</strong> of remote workers living and traveling around the world</div>
+            <img src="images/maps-community.webp" alt="maps-community">
+            <div class="feature-text">✅ <strong>Get unlimited members-only access to cities in 195+ countries</strong> and research the best places to live, travel and work remotely to find yours</div>
+            <img src="images/join-modal-data.webp" alt="data">
+            <div class="feature-text">✅ <strong>Get access to the paid Nomads.com Chat on Telegram</strong> and find your community on the road</div>
+            <img src="images/join-modal-dating.webp" alt="data">
+            <div class="feature-text">✅ <strong>Meet new and interesting people</strong> for dating or friends</div>
+            <img src="images/team.webp" alt="team">
+            <div class="feature-text">✅ <strong>Attend Nomads.com meetups in cities all over the world</strong></div>
+            <img src="images/photo.avif" alt="data">
+            <div class="feature-text">✅ <strong>Get alerts when you're approaching</strong> the 183 days</div>
+            <div class="feature-text">✅ <strong>Use the Climate Finder</strong></div>
+            <div class="feature-text">✅ <strong>Use the FIRE retirement tool</strong></div>
+            <div class="feature-text">✅ Awarded <strong>Best Remote Work Tool</strong> and <strong>Best Travel App</strong></div>
+            <img src="images/join-modal-ph-award.webp" alt="data">
+            <div class="feature-text">✅ <strong>Be the first to receive new remote jobs</strong></div>
+            <div class="feature-text">✅ <strong>Get access to Airline List™ Pro</strong></div>
+            <div class="feature-text small-text-popup">
+              By signing up, you agree to our <strong class="red-text">terms of service and community guidelines</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="popup-right">
+          <div class="video-box">
+            <img src="images/thumbnail.jpg" alt="thumbnail">
+          </div>
+          <div class="member-count">40,006 members + 581 people joined this month</div>
+          <input type="text" placeholder="Type your email..." class="input-email">
+          <select name="gender" class="gender-select">
+            <option selected value="default">Select your gender</option>
+            <option value="man">Man</option>
+            <option value="woman">Woman</option>
+            <option value="other">Other</option>
+          </select>
+          <div class="btn-popup">Join Nomads.com →</div>
+        </div>
+
+      </div>
+
+      <div class="review-list">
+        <div class="review-item">
+          <img src="images/reviwe-pf1.webp" alt="pf1">
+          <span><strong>@gigigriffs:</strong> "Just a quick fun note..."</span>
+        </div>
+        <div class="review-item">
+          <img src="images/reviw-pf2.webp" alt="pf2">
+          <span><strong>@josh_works:</strong> "My wife and I are in Buenos Aires..."</span>
+        </div>
+      </div>
+
+      <div class="popup-bottom">
+        <div class="bottom-left">
+          <p>Nomads.com members<br>work remotely at</p>
+        </div>
+        <div class="bottom-right"></div>
+      </div>
+    </div>
+  </div>
+  <!-- //Popup -->
+
+  <!-- Footer -->
+  <div class="footer">
+    <span>🌍 Join a community of remote workers living around the world</span>
+    <button class="footer-btn">Join Nomads.com</button>
+    <button class="footer-close">✕</button>
+  </div>
+
+  <!-- Tooltip -->
+  <div id="tooltips" class="js-tooltip"></div>
+
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

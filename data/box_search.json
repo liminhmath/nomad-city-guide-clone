@@ -1,0 +1,66 @@
+{
+  "Search_Dropdown": {
+    "columns": [
+      {
+        "id": 1,
+        "options": [
+          { "label": "🍦 Cold now", "tip": "Temperature &lt; 20°C aka cold or freezing" },
+          { "label": "🌤 Mild now", "tip": "Temperature 15°C - 26°C aka comfortable" },
+          { "label": "☀️ Warm now", "tip": "Temperature &lt; 23°C aka warm or hot" },
+          { "label": "💵 &lt;US$1K/mo", "tip": "Costs &lt; $ 1,000 / mo to live" },
+          { "label": "💸 &lt;US$2K/mo", "tip": "Costs &lt; $ 2,000 / mo to live" },
+          { "label": "💰 &lt;US$3K/mo", "tip": "Costs &lt; $ 3,000 / mo to live" },
+          { "label": "👮 Safe", "tip": "Low crime + high safety" },
+          { "label": "📡 Fast internet", "tip": "&lt; 10mbps" },
+          { "label": "💨 Clean air now", "tip": "Good air quality &lt;50 AQI" },
+          { "label": "👍 Liked by members", "tip": "Over half of members liked it" },
+          { "label": "🔥 Popular now", "tip": "Places where members are checked in NOW" },
+          { "label": "📈 Growing in nomads", "tip": "Growing consistently in visits" },
+          { "label": "🏅 Top ranked", "tip": "Highly ranked by NomadScore™" },
+          { "label": "💎 Hidden gem", "tip": "Hiding the top 100 destinations" },
+          { "label": "✨ You haven't been", "tip": "Places you've never been" }
+        ]
+      },
+      {
+        "id": 2,
+        "options": [
+          { "label": "✨ For you", "tip": "Recommends places by analyzing history" },
+          { "label": "🇰🇭 Near Cambodia", "tip": "Less than 6 hours flying from you" },
+          { "label": "🌎 North America", "tip": "Region: North America" },
+          { "label": "💃 Latin America", "tip": "aka South America" },
+          { "label": "🇪🇺 Europe", "tip": "Region: Europe" },
+          { "label": "🌍 Africa", "tip": "Region: Africa" },
+          { "label": "🕌 Middle East", "tip": "Region: Middle East" },
+          { "label": "⛩️ Asia", "tip": "Region: Asia" },
+          { "label": "🏄 Oceania", "tip": "Region: Oceania" },
+          { "label": "🛰 Space", "tip": "Region: Space" },
+          { "label": "🇺🇸 United States", "tip": "Region: USA" },
+          { "label": "🏝 Caribbean", "tip": "Caribbean places" },
+          { "label": "🇪🇺 European Union", "tip": "Member of European Union" },
+          { "label": "🇪🇺 Not in Schengen", "tip": "Outside Schengen area" },
+          { "label": "🤝 Easy to make friends", "tip": "Easy to make friends with locals" }
+        ]
+      },
+      {
+        "id": 3,
+        "options": [
+          { "label": "❤️ Great for dating", "tip": "Great for dating according to surveys" },
+          { "label": "☃️ In the winter", "tip": "Weather filters applied to Dec, Jan, Feb" },
+          { "label": "♻️ All year round", "tip": "Weather filters applied to entire year" },
+          { "label": "🗓 Jan", "tip": "Adjust data for January" },
+          { "label": "🗓 Feb", "tip": "Adjust data for February" },
+          { "label": "🗓 Mar", "tip": "Adjust data for March" },
+          { "label": "🗓 Apr", "tip": "Adjust data for April" },
+          { "label": "🗓 May", "tip": "Adjust data for May" },
+          { "label": "🗓 Jun", "tip": "Adjust data for June" },
+          { "label": "🗓 Jul", "tip": "Adjust data for July" },
+          { "label": "🗓 Aug", "tip": "Adjust data for August" },
+          { "label": "🗓 Sep", "tip": "Adjust data for September" },
+          { "label": "🗓 Oct", "tip": "Adjust data for October" },
+          { "label": "🗓 Nov", "tip": "Adjust data for November" },
+          { "label": "🗓 Dec", "tip": "Adjust data for December" }
+        ]
+      }
+    ]
+  }
+}

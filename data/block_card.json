@@ -1,0 +1,510 @@
+{
+  "rows": [
+
+    {
+      "row_id": 1,
+      "cards": [
+        {
+          "type": "destination",
+          "number": 1, "image": "images/Angkor-Wat.jpg", "alt": "Angkor Wat",
+          "city": "Angkor Wat", "country": "Cambodia",
+          "wifi": 24, "feels": 42, "weather_icon": "⛅", "temp": 32,
+          "heat_icon": "🥵", "aqi": 64, "aqi_icon": "😷", "price": "$1,550 /mo",
+          "stats": {
+            "overall":  { "value": 100, "color": "green"  },
+            "cost":     { "value": 99,  "color": "green"  },
+            "internet": { "value": 50,  "color": "red"    },
+            "liked":    { "value": 70,  "color": "yellow" },
+            "safety":   { "value": 90,  "color": "green"  }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 2, "image": "images/vietnam.webp", "alt": "vietnam",
+          "city": "Da Nang", "country": "Vietnam",
+          "wifi": 9, "feels": 31, "weather_icon": "⛅", "temp": 27,
+          "heat_icon": "🥵", "aqi": null, "aqi_icon": null, "price": "$1,144 /mo",
+          "stats": {
+            "overall":  { "value": 90,  "color": "green"  },
+            "cost":     { "value": 100, "color": "green"  },
+            "internet": { "value": 30,  "color": "red"    },
+            "liked":    { "value": 70,  "color": "yellow" },
+            "safety":   { "value": 80,  "color": "green"  }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 3, "image": "images/ndonesia.webp", "alt": "indonesia",
+          "city": "Uluwatu, Bali", "country": "Indonesia",
+          "wifi": 18, "feels": 35, "weather_icon": "⛅", "temp": 29,
+          "heat_icon": "🥵", "aqi": 12, "aqi_icon": null, "price": "$2,079 /mo",
+          "stats": {
+            "overall":  { "value": 95,  "color": "green" },
+            "cost":     { "value": 98,  "color": "green" },
+            "internet": { "value": 50,  "color": "red"   },
+            "liked":    { "value": 100, "color": "green" },
+            "safety":   { "value": 80,  "color": "green" }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 4, "image": "images/mexico.webp", "alt": "Mexico",
+          "city": "Mexico City", "country": "Mexico",
+          "wifi": 12, "feels": 19, "weather_icon": "⛅", "temp": 18,
+          "heat_icon": null, "aqi": 102, "aqi_icon": "😷", "price": "$2,150 /mo",
+          "stats": {
+            "overall":  { "value": 85, "color": "green"  },
+            "cost":     { "value": 90, "color": "green"  },
+            "internet": { "value": 50, "color": "red"    },
+            "liked":    { "value": 95, "color": "green"  },
+            "safety":   { "value": 50, "color": "red"    }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 5, "image": "images/argentina.webp", "alt": "Argentina",
+          "city": "Buenos Aires", "country": "Argentina",
+          "wifi": 13, "feels": 42, "weather_icon": "☀️", "temp": 26,
+          "heat_icon": null, "aqi": null, "aqi_icon": null, "price": "$1,682 /mo",
+          "stats": {
+            "overall":  { "value": 90, "color": "green"  },
+            "cost":     { "value": 98, "color": "green"  },
+            "internet": { "value": 50, "color": "red"    },
+            "liked":    { "value": 70, "color": "yellow" },
+            "safety":   { "value": 65, "color": "yellow" }
+          }
+        },
+        {
+          "type": "ad_safetywing",
+          "image": "images/safetywing2021-c-scaled2.webp",
+          "text": "Global travel and health coverage for nomads, starting at $2/day",
+          "button": "Get insured"
+        },
+        {
+          "type": "destination",
+          "number": 6, "image": "images/korea.webp", "alt": "Seoul",
+          "city": "Seoul", "country": "South Korea",
+          "wifi": 33, "feels": 11, "weather_icon": "🌫", "temp": 11,
+          "heat_icon": null, "aqi": 70, "aqi_icon": "😷", "price": "$2,462 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green"  },
+            "cost":     { "value": 85,  "color": "green"  },
+            "internet": { "value": 70,  "color": "yellow" },
+            "liked":    { "value": 95,  "color": "green"  },
+            "safety":   { "value": 100, "color": "green"  }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 7, "image": "images/australia.webp", "alt": "Australia",
+          "city": "Melbourne", "country": "Australia",
+          "wifi": 19, "feels": 21, "weather_icon": "🌫", "temp": 32,
+          "heat_icon": null, "aqi": 64, "aqi_icon": null, "price": "$3,810 /mo",
+          "stats": {
+            "overall":  { "value": 90,  "color": "green" },
+            "cost":     { "value": 70,  "color": "red"   },
+            "internet": { "value": 50,  "color": "red"   },
+            "liked":    { "value": 95,  "color": "green" },
+            "safety":   { "value": 100, "color": "green" }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 8, "image": "images/japan.webp", "alt": "Tokyo",
+          "city": "Tokyo", "country": "Japan",
+          "wifi": 27, "feels": 9, "weather_icon": "⛅", "temp": 10,
+          "heat_icon": null, "aqi": 53, "aqi_icon": "😷", "price": "$3,275 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green"  },
+            "cost":     { "value": 65,  "color": "yellow" },
+            "internet": { "value": 50,  "color": "red"    },
+            "liked":    { "value": 98,  "color": "green"  },
+            "safety":   { "value": 100, "color": "green"  }
+          }
+        },
+        {
+          "type": "special_meetups",
+          "title": "🥥 Next meetups (16/mo)",
+          "meetups": [
+            { "date": "Wed 18th Mar", "city": "Da Nang",   "rsvps": 5,  "image": "images/profile1.webp",  "extra_profiles": ["images/profile2.webp","images/profile3.webp","images/profile4.webp","images/profile5.webp","images/profile6.webp","images/profile7.webp"] },
+            { "date": "Thu 19th Mar", "city": "Bangkok",   "rsvps": 8,  "image": "images/profile8.webp",  "extra_profiles": [] },
+            { "date": "Fri 20th Mar", "city": "Lisbon",    "rsvps": 12, "image": "images/profile9.webp",  "extra_profiles": [] },
+            { "date": "Sat 21st Mar", "city": "Bali",      "rsvps": 6,  "image": "images/profile10.webp", "extra_profiles": [] },
+            { "date": "Sun 22nd Mar", "city": "Medellín",  "rsvps": 3,  "image": "images/pf11.webp",      "extra_profiles": [] },
+            { "date": "Mon 23rd Mar", "city": "Tbilisi",   "rsvps": 9,  "image": "images/profile11.webp", "extra_profiles": [] },
+            { "date": "Tue 24th Mar", "city": "Pailin",    "rsvps": 15, "image": "images/profile5.webp",  "extra_profiles": ["images/profile3.webp","images/profile10.webp"] }
+          ]
+        }
+      ]
+    },
+
+    {
+      "row_id": 2,
+      "cards": [
+        {
+          "type": "destination",
+          "number": 9, "image": "images/south-africa.webp", "alt": "Africa",
+          "city": "Cape Town", "country": "South Africa",
+          "wifi": 9, "feels": 21, "weather_icon": "⛅", "temp": 21,
+          "heat_icon": null, "aqi": 37, "aqi_icon": null, "price": "$2,588 /mo",
+          "stats": {
+            "overall":  { "value": 90, "color": "green" },
+            "cost":     { "value": 90, "color": "green" },
+            "internet": { "value": 30, "color": "red"   },
+            "liked":    { "value": 95, "color": "green" },
+            "safety":   { "value": 50, "color": "red"   }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 10, "image": "images/romania.webp", "alt": "Romania",
+          "city": "Timisoara", "country": "Romania",
+          "wifi": 39, "feels": 11, "weather_icon": "⛅", "temp": 11,
+          "heat_icon": null, "aqi": 53, "aqi_icon": "😷", "price": "$2,022 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green"  },
+            "cost":     { "value": 95,  "color": "green"  },
+            "internet": { "value": 70,  "color": "yellow" },
+            "liked":    { "value": 100, "color": "green"  },
+            "safety":   { "value": 85,  "color": "green"  }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 11, "image": "images/zealand.webp", "alt": "New Zealand",
+          "city": "Auckland", "country": "New Zealand",
+          "wifi": 25, "feels": 21, "weather_icon": "⛅", "temp": 21,
+          "heat_icon": null, "aqi": 39, "aqi_icon": null, "price": "$3,288 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green"  },
+            "cost":     { "value": 70,  "color": "yellow" },
+            "internet": { "value": 50,  "color": "red"    },
+            "liked":    { "value": 100, "color": "green"  },
+            "safety":   { "value": 85,  "color": "green"  }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 12, "image": "images/naha-okinawa.webp", "alt": "Okinawa",
+          "city": "Naha, Okinawa", "country": "Japan",
+          "wifi": 27, "feels": 21, "weather_icon": "⛅", "temp": 21,
+          "heat_icon": null, "aqi": null, "aqi_icon": null, "price": "$2,170 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green" },
+            "cost":     { "value": 95,  "color": "green" },
+            "internet": { "value": 50,  "color": "red"   },
+            "liked":    { "value": 100, "color": "green" },
+            "safety":   { "value": 100, "color": "green" }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 13, "image": "images/malaysia.webp", "alt": "Malaysia",
+          "city": "Kuala Lumpur", "country": "Malaysia",
+          "wifi": 18, "feels": 43, "weather_icon": "⛅", "temp": 32,
+          "heat_icon": "🥵", "aqi": null, "aqi_icon": null, "price": "$1,614 /mo",
+          "stats": {
+            "overall":  { "value": 80, "color": "green" },
+            "cost":     { "value": 99, "color": "green" },
+            "internet": { "value": 50, "color": "red"   },
+            "liked":    { "value": 90, "color": "green" },
+            "safety":   { "value": 85, "color": "green" }
+          }
+        },
+        {
+          "type": "ad_girl",
+          "image": "images/girl.webp",
+          "text": "Visit Places on a Budget in Asia",
+          "views": "140x viewed"
+        },
+        {
+          "type": "destination",
+          "number": 14, "image": "images/portugal.webp", "alt": "Portugal",
+          "city": "Ericeira", "country": "Portugal",
+          "wifi": 88, "feels": 18, "weather_icon": "⛅", "temp": 18,
+          "heat_icon": null, "aqi": null, "aqi_icon": null, "price": "$3,593 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green"  },
+            "cost":     { "value": 65,  "color": "yellow" },
+            "internet": { "value": 100, "color": "green"  },
+            "liked":    { "value": 100, "color": "green"  },
+            "safety":   { "value": 100, "color": "green"  }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 15, "image": "images/ploiesti-romania.webp", "alt": "Romania",
+          "city": "Ploiesti", "country": "Romania",
+          "wifi": 33, "feels": 10, "weather_icon": "⛅", "temp": 10,
+          "heat_icon": null, "aqi": 23, "aqi_icon": null, "price": "$2,077 /mo",
+          "stats": {
+            "overall":  { "value": 80,  "color": "green"  },
+            "cost":     { "value": 95,  "color": "green"  },
+            "internet": { "value": 70,  "color": "yellow" },
+            "liked":    { "value": 100, "color": "green"  },
+            "safety":   { "value": 80,  "color": "green"  }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 16, "image": "images/ljubljana-slovenia.webp", "alt": "Slovenia",
+          "city": "Ljubljana", "country": "Slovenia",
+          "wifi": 35, "feels": 10, "weather_icon": "☀️", "temp": 10,
+          "heat_icon": null, "aqi": 70, "aqi_icon": "😷", "price": "$3,300 /mo",
+          "stats": {
+            "overall":  { "value": 90,  "color": "green"  },
+            "cost":     { "value": 65,  "color": "yellow" },
+            "internet": { "value": 50,  "color": "yellow" },
+            "liked":    { "value": 100, "color": "green"  },
+            "safety":   { "value": 100, "color": "green"  }
+          }
+        },
+        {
+          "type": "special_traveling",
+          "title": "🛩 Traveling now (22)",
+          "avatars": [
+            { "image": "images/avata1.webp",   "job": "Designer at a tech company",  "location": "San Francisco, United States" },
+            { "image": "images/avatar2.webp",  "job": "Developer at a startup",      "location": "Berlin, Germany" },
+            { "image": "images/avatar3.webp",  "job": "Writer & content creator",    "location": "Lisbon, Portugal" },
+            { "image": "images/avatar4.webp",  "job": "Marketing consultant",        "location": "Bangkok, Thailand" },
+            { "image": "images/avatar5.webp",  "job": "Product manager",             "location": "Bali, Indonesia" },
+            { "image": "images/avatar6.webp",  "job": "Freelance photographer",      "location": "Medellin, Colombia" },
+            { "image": "images/avatar7.webp",  "job": "UX researcher",               "location": "Tokyo, Japan" },
+            { "image": "images/avatar8.webp",  "job": "Software engineer",           "location": "Mexico City, Mexico" },
+            { "image": "images/avatar9.webp",  "job": "Data analyst",                "location": "Chiang Mai, Thailand" },
+            { "image": "images/avatar10.webp", "job": "Graphic designer",            "location": "Barcelona, Spain" },
+            { "image": "images/avatar11.webp", "job": "Full-stack developer",        "location": "Tbilisi, Georgia" },
+            { "image": "images/avatar12.webp", "job": "Content strategist",          "location": "Buenos Aires, Argentina" },
+            { "image": "images/avatar13.webp", "job": "iOS developer",               "location": "Prague, Czech Republic" },
+            { "image": "images/avatar14.webp", "job": "Online educator",             "location": "Playa del Carmen, Mexico" },
+            { "image": "images/avatar15.webp", "job": "SEO specialist",              "location": "Canggu, Bali" },
+            { "image": "images/avatar16.webp", "job": "Brand consultant",            "location": "Cape Town, South Africa" },
+            { "image": "images/avatar17.webp", "job": "Copywriter",                  "location": "Split, Croatia" },
+            { "image": "images/avatar18.webp", "job": "DevOps engineer",             "location": "Kuala Lumpur, Malaysia" },
+            { "image": "images/avatar19.webp", "job": "Growth hacker",               "location": "Ho Chi Minh City, Vietnam" },
+            { "image": "images/avatar20.webp", "job": "Video editor",                "location": "Tulum, Mexico" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "row_id": 3,
+      "cards": [
+        {
+          "type": "destination",
+          "number": 17, "image": "images/montevideo-uruguay.webp", "alt": "Uruguay",
+          "city": "Montevideo", "country": "Uruguay",
+          "wifi": 17, "feels": 21, "weather_icon": "⛅", "temp": 21,
+          "heat_icon": null, "aqi": null, "aqi_icon": null, "price": "$2,811 /mo",
+          "stats": {
+            "overall":  { "value": 90, "color": "green"  },
+            "cost":     { "value": 85, "color": "green"  },
+            "internet": { "value": 50, "color": "red"    },
+            "liked":    { "value": 95, "color": "green"  },
+            "safety":   { "value": 70, "color": "yellow" }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 18, "image": "images/sao-paulo-brazil.webp", "alt": "Brazil",
+          "city": "Sao Paulo", "country": "Brazil",
+          "wifi": 17, "feels": 24, "weather_icon": "⛅", "temp": 65,
+          "heat_icon": null, "aqi": 65, "aqi_icon": "😷", "price": "$1,962 /mo",
+          "stats": {
+            "overall":  { "value": 85, "color": "green"  },
+            "cost":     { "value": 95, "color": "green"  },
+            "internet": { "value": 50, "color": "red"    },
+            "liked":    { "value": 85, "color": "green"  },
+            "safety":   { "value": 70, "color": "yellow" }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 19, "image": "images/pokhara-nepal.webp", "alt": "Nepal",
+          "city": "Pokhara", "country": "Nepal",
+          "wifi": 8, "feels": 23, "weather_icon": "⛅", "temp": 23,
+          "heat_icon": null, "aqi": null, "aqi_icon": null, "price": "$887 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green" },
+            "cost":     { "value": 100, "color": "green" },
+            "internet": { "value": 50,  "color": "red"   },
+            "liked":    { "value": 90,  "color": "green" },
+            "safety":   { "value": 85,  "color": "green" }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 20, "image": "images/chiang-mai-thailand.webp", "alt": "Thailand",
+          "city": "Chiang Mai", "country": "Thailand",
+          "wifi": 20, "feels": 36, "weather_icon": "⛅", "temp": 32,
+          "heat_icon": null, "aqi": 57, "aqi_icon": null, "price": "$2,170 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green" },
+            "cost":     { "value": 95,  "color": "green" },
+            "internet": { "value": 50,  "color": "red"   },
+            "liked":    { "value": 100, "color": "green" },
+            "safety":   { "value": 100, "color": "green" }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 22, "image": "images/budapest-hungary.webp", "alt": "Hungary",
+          "city": "Budapest", "country": "Hungary",
+          "wifi": 33, "feels": 10, "weather_icon": "⛅", "temp": 10,
+          "heat_icon": null, "aqi": 122, "aqi_icon": "😷", "price": "$2,615 /mo",
+          "stats": {
+            "overall":  { "value": 90, "color": "green"  },
+            "cost":     { "value": 90, "color": "green"  },
+            "internet": { "value": 65, "color": "yellow" },
+            "liked":    { "value": 95, "color": "green"  },
+            "safety":   { "value": 85, "color": "green"  }
+          }
+        },
+        {
+          "type": "special_members",
+          "title": "👋 New members (674/mo)",
+          "avatars": [
+            { "image": "images/avatar21.webp", "job": "Designer at a tech company",  "location": "San Francisco, United States" },
+            { "image": "images/avatar22.webp", "job": "Developer at a startup",      "location": "Berlin, Germany" },
+            { "image": "images/avatar23.webp", "job": "Writer & content creator",    "location": "Lisbon, Portugal" },
+            { "image": "images/avatar24.webp", "job": "Marketing consultant",        "location": "Bangkok, Thailand" },
+            { "image": "images/avatar25.webp", "job": "Product manager",             "location": "Bali, Indonesia" },
+            { "image": "images/avatar26.webp", "job": "Freelance photographer",      "location": "Medellin, Colombia" },
+            { "image": "images/avatar27.webp", "job": "UX researcher",               "location": "Tokyo, Japan" },
+            { "image": "images/avatar28.webp", "job": "Software engineer",           "location": "Mexico City, Mexico" },
+            { "image": "images/avatar29.webp", "job": "Data analyst",                "location": "Chiang Mai, Thailand" },
+            { "image": "images/avatar30.webp", "job": "Graphic designer",            "location": "Barcelona, Spain" },
+            { "image": "images/avatar31.webp", "job": "Full-stack developer",        "location": "Tbilisi, Georgia" },
+            { "image": "images/avatar32.webp", "job": "Content strategist",          "location": "Buenos Aires, Argentina" },
+            { "image": "images/avatar33.webp", "job": "iOS developer",               "location": "Prague, Czech Republic" },
+            { "image": "images/avatar34.webp", "job": "Online educator",             "location": "Playa del Carmen, Mexico" },
+            { "image": "images/avatar35.webp", "job": "SEO specialist",              "location": "Canggu, Bali" },
+            { "image": "images/avatar36.webp", "job": "Brand consultant",            "location": "Cape Town, South Africa" },
+            { "image": "images/avatar5.webp",  "job": "Copywriter",                  "location": "Split, Croatia" },
+            { "image": "images/avatar4.webp",  "job": "DevOps engineer",             "location": "Kuala Lumpur, Malaysia" },
+            { "image": "images/avatar6.webp",  "job": "Growth hacker",               "location": "Ho Chi Minh City, Vietnam" },
+            { "image": "images/avatar17.webp", "job": "Video editor",                "location": "Tulum, Mexico" }
+          ]
+        },
+        {
+          "type": "destination",
+          "number": 28, "image": "images/dallas-tx-united-states.webp", "alt": "United States",
+          "city": "Dallas, TX", "country": "United States",
+          "wifi": 71, "feels": 30, "weather_icon": "⛅", "temp": 29,
+          "heat_icon": null, "aqi": null, "aqi_icon": null, "price": "$3,892 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green"  },
+            "cost":     { "value": 50,  "color": "red"    },
+            "internet": { "value": 98,  "color": "green"  },
+            "liked":    { "value": 100, "color": "green"  },
+            "safety":   { "value": 50,  "color": "yellow" }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 21, "image": "images/hong-kong-hong-kong.webp", "alt": "Hong Kong",
+          "city": "Hong Kong", "country": "Hong Kong",
+          "wifi": 223, "feels": 23, "weather_icon": "⛅", "temp": 23,
+          "heat_icon": null, "aqi": null, "aqi_icon": null, "price": "$2,762 /mo",
+          "stats": {
+            "overall":  { "value": 85, "color": "green" },
+            "cost":     { "value": 85, "color": "green" },
+            "internet": { "value": 95, "color": "green" },
+            "liked":    { "value": 90, "color": "green" },
+            "safety":   { "value": 85, "color": "green" }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 27, "image": "images/portugal.webp", "alt": "Portugal",
+          "city": "Aveiro", "country": "Portugal",
+          "wifi": 35, "feels": 17, "weather_icon": "⛅", "temp": 26,
+          "heat_icon": null, "aqi": null, "aqi_icon": null, "price": "$2,661 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green"  },
+            "cost":     { "value": 85,  "color": "green"  },
+            "internet": { "value": 70,  "color": "yellow" },
+            "liked":    { "value": 100, "color": "green"  },
+            "safety":   { "value": 100, "color": "green"  }
+          }
+        },
+        {
+          "type": "ad_residency",
+          "image": "images/img-card29.avif",
+          "text": "Get legal residency in 🇪🇸 Spain or 🇵🇹 Portugal. Your one-stop-shop for all your moving needs: visas, taxes, NIFs, bank accounts, and more.",
+          "button": "Get residency"
+        }
+      ]
+    },
+
+    {
+      "row_id": 4,
+      "cards": [
+        {
+          "type": "destination",
+          "number": 44, "image": "images/munich-germany.webp", "alt": "Germany",
+          "city": "Munich", "country": "Germany",
+          "wifi": 27, "feels": 5, "weather_icon": "⛅", "temp": 7,
+          "heat_icon": null, "aqi": 76, "aqi_icon": "😷", "price": "$4,374 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green" },
+            "cost":     { "value": 30,  "color": "red"   },
+            "internet": { "value": 50,  "color": "red"   },
+            "liked":    { "value": 95,  "color": "green" },
+            "safety":   { "value": 100, "color": "green" }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 45, "image": "images/preah-vihear.jpg", "alt": "Preah Vihear",
+          "city": "Preah Vihear Temple", "country": "Cambodia",
+          "wifi": 77, "feels": 46, "weather_icon": "⛅", "temp": 46,
+          "heat_icon": "🥵", "aqi": 53, "aqi_icon": "😷", "price": "$1,022 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green"  },
+            "cost":     { "value": 65,  "color": "green"  },
+            "internet": { "value": 70,  "color": "yellow" },
+            "liked":    { "value": 100, "color": "green"  },
+            "safety":   { "value": 95,  "color": "green"  }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 46, "image": "images/coimbra-portugal.webp", "alt": "Portugal",
+          "city": "Coimbra", "country": "Portugal",
+          "wifi": 35, "feels": 16, "weather_icon": "⛅", "temp": 16,
+          "heat_icon": null, "aqi": null, "aqi_icon": null, "price": "$2,773 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green"  },
+            "cost":     { "value": 85,  "color": "green"  },
+            "internet": { "value": 70,  "color": "yellow" },
+            "liked":    { "value": 100, "color": "green"  },
+            "safety":   { "value": 85,  "color": "green"  }
+          }
+        },
+        {
+          "type": "destination",
+          "number": 47, "image": "images/jaipur-india.webp", "alt": "India",
+          "city": "Jaipur", "country": "India",
+          "wifi": 11, "feels": 25, "weather_icon": "⛅", "temp": 25,
+          "heat_icon": null, "aqi": null, "aqi_icon": null, "price": "$970 /mo",
+          "stats": {
+            "overall":  { "value": 85,  "color": "green" },
+            "cost":     { "value": 100, "color": "green" },
+            "internet": { "value": 30,  "color": "red"   },
+            "liked":    { "value": 100, "color": "green" },
+            "safety":   { "value": 85,  "color": "green" }
+          }
+        },
+        {
+          "type": "special_chat",
+          "title": "🤩 New Nomads.com chat",
+          "image": "images/join-modal-telegram.png",
+          "button": "Join the chat"
+        }
+      ]
+    }
+
+  ]
+}
